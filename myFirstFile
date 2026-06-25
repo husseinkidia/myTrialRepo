@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARIBU</title>
+</head>
+<body>
+   <?php
+    echo "Hello Kidia";
+    $age = 25;
+    echo "My age is: " . $age;
+    $address = "123 Main St, Cityville";
+    echo "My address is: " . $address;
+    $phone = "555-1234";
+    echo "My phone number is: " . $phone;
+    var_dump($age, $address, $phone);
+    $cars = array("Toyota", "Honda", "Ford");
+    echo "My favorite car is: " . $cars[0];
+    class Person {
+        public $name;
+        public $age;
+
+        public function __construct($name, $age) {
+            $this->name = $name;
+            $this->age = $age;
+        }
+
+        public function greet() {
+            return "Hello, my name is " . $this->name . " and I am " . $this->age . " years old.";
+        }
+    }
+    $myPerson = new Person("Kidia", 25);
+    echo $myPerson->greet();
+
+?> 
+</body>
+</html>
